@@ -1,0 +1,6 @@
+{
+  "name": "Ārṣa Granthāgāra — Sanatan Dharma Digital Scripture Archive",
+  "description": "An authoritative digital scripture archive for Sanatan Dharma featuring the complete Shruti, Smriti, Itihasa, Purana, Agama, and Stotra taxonomy, tri-lingual verse study, Master Index, Dharma Guide AI, and post-deployment verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
